@@ -1,0 +1,19 @@
+item,Laurel,Speed,Dundalk,Horner,McKenzie
+Runs,63,63,81,57,31
+Main runs,61,61,61,49,27
+Robustness runs,2,2,20,8,2
+Simulation-length tests,0,0,0,0,2
+Storms,"T2, T25, T100, T100_SSP245","T2, T25, T100, T100_SSP245","T2, T25, T100, T100_SSP245","T2, T25, T100, T100_SSP245","T2, T25, T100, T100_SSP245"
+Simulation window (h),48,48,48,48,"48, 96, 144"
+Runs finished successfully (HEC-RAS),63 of 63,63 of 63,81 of 81,57 of 57,31 of 31
+"Volume accounting error, median (%)",0.016,0.012,0.037,0.031,0.007
+"Volume accounting error, maximum (%)",0.036,0.026,0.179,0.059,0.023
+Runs with solver iteration-limit warnings,0,0,2 (full-momentum test runs; max cell water-surface error 0.50 m),2 (full-momentum test runs; max cell water-surface error 1.01 m),0
+Runs checked against the HEC-RAS output,63,63,81,57,29
+Output reaches the end of the simulation window,63 of 63,63 of 63,81 of 81,57 of 57,29 of 29
+"Plan, geometry and flow file of each result as intended",63 of 63,63 of 63,81 of 81,57 of 57,29 of 29
+Same rainfall total in every run of a storm,yes,yes,yes,yes,yes
+"Manning's n, curve number and terrain change only where the scenario changes them",63 of 63,63 of 63,79 of 79 (2 runs on the 15 m mesh compared on mean values),57 of 57,29 of 29
+No two runs with identical outlet hydrographs,yes,yes,yes,yes,yes
+Rainfall excess recomputed with the SCS curve-number equation vs HEC-RAS,61 runs; max difference 0.02 %,61 runs; max difference 0.03 %,61 runs; max difference 0.05 %,49 runs; max difference 0.02 %,27 runs; max difference 0.01 %
+Peak flow and timing in the result tables match the HEC-RAS output,59 of 59,59 of 59,59 of 59,46 of 46,25 of 25

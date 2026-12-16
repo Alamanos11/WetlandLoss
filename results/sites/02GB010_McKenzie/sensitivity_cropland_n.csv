@@ -1,0 +1,4 @@
+storm,cropland_n,base_plan,loss_plan,base_peak_m3s,loss_peak_m3s,d_peak_m3s_pct,base_runoff_mm,loss_runoff_mm,d_runoff_mm_pct,base_flooded_km2_d03,loss_flooded_km2_d03,d_flooded_km2_d03_pct
+T25,0.06,p03,p21,13.168,18.639,41.55,16.653,21.199,27.3,9.9764,10.1817,2.06
+T100,0.06,p02,p09,27.114,37.187,37.15,31.818,37.047,16.43,13.3902,13.6199,1.72
+T100,0.1,p58,p59,25.748,28.867,12.11,30.789,33.302,8.16,13.613,13.8481,1.73

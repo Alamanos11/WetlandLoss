@@ -1,0 +1,2160 @@
+====================================================================================================
+McKenzie p02_BurnT100h
+====================================================================================================
+Plan: 'Burned T100 hist' (McKenzie.p02)
+Simulation started at: 12Dec2026 01:47:06 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover
+  Infiltration: InfiltrationSCS
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:16:42       timestep =              5.114      (sec)
+03JAN2000 13:24:12       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6162
+Overall Volume Accounting Error as percentage:          0.006298
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:47:21
+Complete Process	 1:47:24
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	53.7x
+Complete Process	53.6x
+
+====================================================================================================
+McKenzie p03_BurnT25
+====================================================================================================
+Plan: 'Burned T25' (McKenzie.p03)
+Simulation started at: 12Dec2026 03:34:30 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover
+  Infiltration: InfiltrationSCS
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.8057
+Overall Volume Accounting Error as percentage:           0.01217
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:12:47
+Complete Process	 1:12:50
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	79.1x
+Complete Process	79.1x
+
+====================================================================================================
+McKenzie p04_BurnT2
+====================================================================================================
+Plan: 'Burned T2' (McKenzie.p04)
+Simulation started at: 12Dec2026 04:47:21 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover
+  Infiltration: InfiltrationSCS
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 01:36:28       timestep =            10.227      (sec)
+01JAN2000 01:37:09       timestep =            20.455      (sec)
+01JAN2000 01:38:52       timestep =            40.909      (sec)
+01JAN2000 01:42:16       timestep =       01:21.818     (min:sec)
+01JAN2000 01:49:05       timestep =       02:43.637     (min:sec)
+01JAN2000 04:19:05       timestep =       01:21.818     (min:sec)
+01JAN2000 10:04:05       timestep =            40.909      (sec)
+01JAN2000 11:46:22       timestep =            20.455      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.5072
+Overall Volume Accounting Error as percentage:           0.02266
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	   47:53
+Complete Process	   47:56
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	120x
+Complete Process	120x
+
+====================================================================================================
+McKenzie p05_BurnT100s245
+====================================================================================================
+Plan: 'Burned T100 SSP245' (McKenzie.p05)
+Simulation started at: 12Dec2026 05:35:18 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover
+  Infiltration: InfiltrationSCS
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:15:51       timestep =            10.227      (sec)
+01JAN2000 04:16:42       timestep =            20.455      (sec)
+01JAN2000 04:18:24       timestep =            40.909      (sec)
+01JAN2000 04:21:49       timestep =       01:21.818     (min:sec)
+01JAN2000 04:27:16       timestep =       02:43.637     (min:sec)
+01JAN2000 06:46:22       timestep =       01:21.818     (min:sec)
+01JAN2000 07:46:22       timestep =            40.909      (sec)
+01JAN2000 10:38:11       timestep =            20.455      (sec)
+01JAN2000 11:46:42       timestep =            10.227      (sec)
+01JAN2000 14:28:58       timestep =              5.114      (sec)
+03JAN2000 15:01:01       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6357
+Overall Volume Accounting Error as percentage:          0.004759
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:49:09
+Complete Process	 1:49:11
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	52.8x
+Complete Process	52.7x
+
+====================================================================================================
+McKenzie p06_LCr25T100
+====================================================================================================
+Plan: 'T100 LC rand25' (McKenzie.p06)
+Simulation started at: 12Dec2026 07:25:11 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand25
+  Infiltration: InfiltrationSCS_rand25
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 77.81 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:16:32       timestep =              5.114      (sec)
+03JAN2000 13:08:52       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6373
+Overall Volume Accounting Error as percentage:          0.006468
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:20
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:46:38
+Complete Process	 1:47:59
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	54.0x
+Complete Process	53.3x
+
+====================================================================================================
+McKenzie p07_LCr50T100
+====================================================================================================
+Plan: 'T100 LC rand50' (McKenzie.p07)
+Simulation started at: 12Dec2026 09:13:31 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand50
+  Infiltration: InfiltrationSCS_rand50
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 76.54 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:16:32       timestep =              5.114      (sec)
+03JAN2000 10:56:05       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6416
+Overall Volume Accounting Error as percentage:          0.006486
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:19
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:45:05
+Complete Process	 1:46:24
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	54.8x
+Complete Process	54.1x
+
+====================================================================================================
+McKenzie p08_LCr75T100
+====================================================================================================
+Plan: 'T100 LC rand75' (McKenzie.p08)
+Simulation started at: 12Dec2026 11:00:19 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand75
+  Infiltration: InfiltrationSCS_rand75
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 79.74 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 14:55:54       timestep =              5.114      (sec)
+03JAN2000 09:25:13       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6844
+Overall Volume Accounting Error as percentage:          0.006857
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:24
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:45:00
+Complete Process	 1:46:25
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	54.9x
+Complete Process	54.1x
+
+====================================================================================================
+McKenzie p09_LCr100T100
+====================================================================================================
+Plan: 'T100 LC rand100' (McKenzie.p09)
+Simulation started at: 12Dec2026 12:47:11 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand100
+  Infiltration: InfiltrationSCS_rand100
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 83.86 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 14:53:11       timestep =              5.114      (sec)
+03JAN2000 07:53:01       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6813
+Overall Volume Accounting Error as percentage:          0.006775
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:27
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:43:40
+Complete Process	 1:45:07
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	55.6x
+Complete Process	54.8x
+
+====================================================================================================
+McKenzie p13_Sr100T100
+====================================================================================================
+Plan: 'T100 S rand100' (McKenzie.p13)
+Simulation started at: 13Dec2026 01:43:29 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: Burn_wfill100
+  Land Cover: LandCover
+  Infiltration: InfiltrationSCS
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 77.03 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:27:16       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:16:11       timestep =              5.114      (sec)
+03JAN2000 13:49:46       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6448
+Overall Volume Accounting Error as percentage:          0.006590
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:22
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:47:40
+Complete Process	 1:49:03
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	53.5x
+Complete Process	52.8x
+
+====================================================================================================
+McKenzie p18_LCr25T25
+====================================================================================================
+Plan: 'T25 LC rand25' (McKenzie.p18)
+Simulation started at: 12Dec2026 02:33:02 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand25
+  Infiltration: InfiltrationSCS_rand25
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.8704
+Overall Volume Accounting Error as percentage:           0.01303
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       3
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:11:32
+Complete Process	 1:11:36
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	80.5x
+Complete Process	80.4x
+
+====================================================================================================
+McKenzie p19_LCr50T25
+====================================================================================================
+Plan: 'T25 LC rand50' (McKenzie.p19)
+Simulation started at: 12Dec2026 03:44:46 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand50
+  Infiltration: InfiltrationSCS_rand50
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.8299
+Overall Volume Accounting Error as percentage:           0.01235
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       3
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:12:29
+Complete Process	 1:12:36
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	79.5x
+Complete Process	79.3x
+
+====================================================================================================
+McKenzie p20_LCr75T25
+====================================================================================================
+Plan: 'T25 LC rand75' (McKenzie.p20)
+Simulation started at: 12Dec2026 04:57:28 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand75
+  Infiltration: InfiltrationSCS_rand75
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.8206
+Overall Volume Accounting Error as percentage:           0.01208
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:13:29
+Complete Process	 1:13:31
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	78.4x
+Complete Process	78.3x
+
+====================================================================================================
+McKenzie p21_LCr100T25
+====================================================================================================
+Plan: 'T25 LC rand100' (McKenzie.p21)
+Simulation started at: 12Dec2026 06:11:08 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand100
+  Infiltration: InfiltrationSCS_rand100
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.8104
+Overall Volume Accounting Error as percentage:           0.01182
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:14:31
+Complete Process	 1:14:34
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	77.3x
+Complete Process	77.2x
+
+====================================================================================================
+McKenzie p42_nOnlyT25
+====================================================================================================
+Plan: 'T25 n_only' (McKenzie.p42)
+Simulation started at: 12Dec2026 07:26:22 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand100
+  Infiltration: InfiltrationSCS
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 79.78 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.8298
+Overall Volume Accounting Error as percentage:           0.01253
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:22
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:14:53
+Complete Process	 1:16:16
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	76.9x
+Complete Process	75.5x
+
+====================================================================================================
+McKenzie p43_CNonlyT25
+====================================================================================================
+Plan: 'T25 CN_only' (McKenzie.p43)
+Simulation started at: 12Dec2026 08:42:56 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover
+  Infiltration: InfiltrationSCS_rand100
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 80.32 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.7452
+Overall Volume Accounting Error as percentage:           0.01087
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:23
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:13:53
+Complete Process	 1:15:17
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	77.9x
+Complete Process	76.5x
+
+====================================================================================================
+McKenzie p44_RipT25
+====================================================================================================
+Plan: 'T25 riparian' (McKenzie.p44)
+Simulation started at: 12Dec2026 09:58:35 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rip
+  Infiltration: InfiltrationSCS_rip
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 76.28 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.7806
+Overall Volume Accounting Error as percentage:           0.01150
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:18
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:14:54
+Complete Process	 1:16:13
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	76.9x
+Complete Process	75.6x
+
+====================================================================================================
+McKenzie p45_NoRipT25
+====================================================================================================
+Plan: 'T25 non_riparian' (McKenzie.p45)
+Simulation started at: 12Dec2026 11:15:14 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_norip
+  Infiltration: InfiltrationSCS_norip
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 80.19 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.8164
+Overall Volume Accounting Error as percentage:           0.01220
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:23
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:12:28
+Complete Process	 1:13:52
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	79.5x
+Complete Process	78.0x
+
+====================================================================================================
+McKenzie p46_UpT25
+====================================================================================================
+Plan: 'T25 upper_half' (McKenzie.p46)
+Simulation started at: 13Dec2026 12:29:27 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_upper
+  Infiltration: InfiltrationSCS_upper
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 76.56 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.8109
+Overall Volume Accounting Error as percentage:           0.01211
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:19
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:15:54
+Complete Process	 1:17:14
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	75.9x
+Complete Process	74.6x
+
+====================================================================================================
+McKenzie p47_LowT25
+====================================================================================================
+Plan: 'T25 lower_half' (McKenzie.p47)
+Simulation started at: 13Dec2026 01:47:02 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_lower
+  Infiltration: InfiltrationSCS_lower
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 77.17 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 02:26:35       timestep =            10.227      (sec)
+01JAN2000 02:27:16       timestep =            20.455      (sec)
+01JAN2000 02:28:38       timestep =            40.909      (sec)
+01JAN2000 02:31:22       timestep =       01:21.818     (min:sec)
+01JAN2000 02:38:11       timestep =       02:43.637     (min:sec)
+01JAN2000 05:57:16       timestep =       01:21.818     (min:sec)
+01JAN2000 06:23:11       timestep =            40.909      (sec)
+01JAN2000 11:19:05       timestep =            20.455      (sec)
+01JAN2000 11:48:45       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.8196
+Overall Volume Accounting Error as percentage:           0.01208
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:19
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:12:31
+Complete Process	 1:13:51
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	79.4x
+Complete Process	78.0x
+
+====================================================================================================
+McKenzie p48_nOnlyT100
+====================================================================================================
+Plan: 'T100 n_only' (McKenzie.p48)
+Simulation started at: 13Dec2026 03:01:00 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand100
+  Infiltration: InfiltrationSCS
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 14:54:43       timestep =              5.114      (sec)
+03JAN2000 07:48:24       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6458
+Overall Volume Accounting Error as percentage:          0.006600
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       3
+Preprocessing Geometry	       1
+Unsteady Flow Computations	 1:45:47
+Complete Process	 1:45:53
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	54.4x
+Complete Process	54.4x
+
+====================================================================================================
+McKenzie p49_CNonlyT100
+====================================================================================================
+Plan: 'T100 CN_only' (McKenzie.p49)
+Simulation started at: 13Dec2026 04:47:05 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover
+  Infiltration: InfiltrationSCS_rand100
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 10:00:00       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:15:00       timestep =              5.114      (sec)
+03JAN2000 13:25:03       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:             1.325
+Overall Volume Accounting Error as percentage:           0.01318
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:47:05
+Complete Process	 1:47:07
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	53.8x
+Complete Process	53.8x
+
+====================================================================================================
+McKenzie p50_RipT100
+====================================================================================================
+Plan: 'T100 riparian' (McKenzie.p50)
+Simulation started at: 13Dec2026 06:34:20 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rip
+  Infiltration: InfiltrationSCS_rip
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 14:54:22       timestep =              5.114      (sec)
+03JAN2000 07:57:57       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6691
+Overall Volume Accounting Error as percentage:          0.006709
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:46:05
+Complete Process	 1:46:07
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	54.3x
+Complete Process	54.3x
+
+====================================================================================================
+McKenzie p51_NoRipT100
+====================================================================================================
+Plan: 'T100 non_riparian' (McKenzie.p51)
+Simulation started at: 13Dec2026 08:20:35 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_norip
+  Infiltration: InfiltrationSCS_norip
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:15:10       timestep =              5.114      (sec)
+03JAN2000 13:19:05       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6293
+Overall Volume Accounting Error as percentage:          0.006379
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:47:16
+Complete Process	 1:47:18
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	53.7x
+Complete Process	53.7x
+
+====================================================================================================
+McKenzie p52_UpT100
+====================================================================================================
+Plan: 'T100 upper_half' (McKenzie.p52)
+Simulation started at: 13Dec2026 10:08:02 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_upper
+  Infiltration: InfiltrationSCS_upper
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 14:53:11       timestep =              5.114      (sec)
+03JAN2000 07:53:01       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6755
+Overall Volume Accounting Error as percentage:          0.006846
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:46:01
+Complete Process	 1:46:04
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	54.3x
+Complete Process	54.3x
+
+====================================================================================================
+McKenzie p53_LowT100
+====================================================================================================
+Plan: 'T100 lower_half' (McKenzie.p53)
+Simulation started at: 13Dec2026 11:54:16 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_lower
+  Infiltration: InfiltrationSCS_lower
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:16:42       timestep =              5.114      (sec)
+03JAN2000 13:24:12       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6370
+Overall Volume Accounting Error as percentage:          0.006387
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	      12
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:47:15
+Complete Process	 1:47:27
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	53.7x
+Complete Process	53.6x
+
+====================================================================================================
+McKenzie p58_Bn10T100
+====================================================================================================
+Plan: 'T100 base_n010' (McKenzie.p58)
+Simulation started at: 13Dec2026 03:32:56 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_base_crop010
+  Infiltration: InfiltrationSCS_base_crop010
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 78.56 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 16:00:41       timestep =              5.114      (sec)
+03JAN2000 14:46:32       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.5835
+Overall Volume Accounting Error as percentage:          0.005964
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:21
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:47:30
+Complete Process	 1:48:51
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	53.6x
+Complete Process	52.9x
+
+====================================================================================================
+McKenzie p59_LCn10T100
+====================================================================================================
+Plan: 'T100 LC_n010' (McKenzie.p59)
+Simulation started at: 13Dec2026 05:22:06 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_rand100_crop010
+  Infiltration: InfiltrationSCS_rand100_crop010
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 78.02 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:56:05       timestep =              5.114      (sec)
+03JAN2000 13:39:02       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6797
+Overall Volume Accounting Error as percentage:          0.006760
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:20
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:46:36
+Complete Process	 1:47:57
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	54.0x
+Complete Process	53.4x
+
+====================================================================================================
+McKenzie p76_RbWn08Base
+====================================================================================================
+Plan: 'T100 base n wet 0.08' (McKenzie.p76)
+Simulation started at: 15Dec2026 09:48:08 PM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_base_wetn008
+  Infiltration: InfiltrationSCS_base_wetn008
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 76.28 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:04:46       timestep =              5.114      (sec)
+03JAN2000 10:02:13       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6711
+Overall Volume Accounting Error as percentage:          0.006859
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:19
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:50:51
+Complete Process	 1:52:11
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	52.0x
+Complete Process	51.3x
+
+====================================================================================================
+McKenzie p81_RbWn16Base
+====================================================================================================
+Plan: 'T100 base n wet 0.16' (McKenzie.p81)
+Simulation started at: 16Dec2026 02:19:28 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover_base_wetn016
+  Infiltration: InfiltrationSCS_base_wetn016
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 77.17 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:39:22       timestep =              5.114      (sec)
+03JAN2000 17:58:48       timestep =            10.227      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.5381
+Overall Volume Accounting Error as percentage:          0.005500
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:20
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:53:05
+Complete Process	 1:54:26
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	50.9x
+Complete Process	50.3x
+
+====================================================================================================
+McKenzie p02_BurnT100h_48h
+====================================================================================================
+Plan: 'Burned T100 hist' (McKenzie.p02)
+Simulation started at: 10Dec2026 08:35:18 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover
+  Infiltration: InfiltrationSCS
+  Computing 2D Flow Area 'McKenzie' tables: Property tables do not exist.
+  2D Flow Area 'McKenzie' tables complete 73.95 sec
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:16:42       timestep =              5.114      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.5798
+Overall Volume Accounting Error as percentage:          0.005926
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	    1:17
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 1:03:11
+Complete Process	 1:04:28
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	45.6x
+Complete Process	44.7x
+
+====================================================================================================
+McKenzie p02_BurnT100h_144h
+====================================================================================================
+Plan: 'Burned T100 hist' (McKenzie.p02)
+Simulation started at: 10Dec2026 11:44:32 AM
+
+Writing Plan GIS Data...
+Completed Writing Plan GIS Data
+Writing Geometry...
+  Terrain: LiDAR2016-18_2m_burn
+  Land Cover: LandCover
+  Infiltration: InfiltrationSCS
+  McKenzie: Mesh property tables are current.
+Completed Writing Geometry
+Writing Event Conditions ...
+Completed Writing Event Condition Data
+
+	
+Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+ 
+
+Finished Processing Geometry
+
+Parallelization CPU Affinity ON (Performance Cores 0,2,4,6,8,10)
+
+Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+ 
+	
+Unsteady Input Summary:
+
+2D Area	Cells	 Cores	Solvers	
+McKenzie        	  191635	     6	    Diffusion Wave Equation Set (fastest)
+
+Maximum adaptive timestep = 02:43.637    Minimum adaptive timestep = 00:00.32
+Initial adaptive timestep = 00:05.114
+
+01JAN2000 04:58:28       timestep =            10.227      (sec)
+01JAN2000 04:59:19       timestep =            20.455      (sec)
+01JAN2000 05:00:41       timestep =            40.909      (sec)
+01JAN2000 05:04:05       timestep =       01:21.818     (min:sec)
+01JAN2000 05:10:54       timestep =       02:43.637     (min:sec)
+01JAN2000 07:02:43       timestep =       01:21.818     (min:sec)
+01JAN2000 08:21:49       timestep =            40.909      (sec)
+01JAN2000 11:02:43       timestep =            20.455      (sec)
+01JAN2000 11:47:23       timestep =            10.227      (sec)
+01JAN2000 15:16:42       timestep =              5.114      (sec)
+03JAN2000 13:24:12       timestep =            10.227      (sec)
+06JAN2000 11:32:03       timestep =            20.455      (sec)
+
+Overall Volume Accounting Error in 1000 m^3:            0.6295
+Overall Volume Accounting Error as percentage:          0.006433
+Please review "Computational Log File" output for volume accounting details
+
+Writing Results to DSS
+
+Finished Unsteady Flow Simulation
+
+1D Post Process Skipped (simulation is all 2D)
+
+Computations Summary
+
+Computation Task	Time(hh:mm:ss)
+Completing Geometry, Flow and Plan	       2
+Preprocessing Geometry	<1
+Unsteady Flow Computations	 2:28:00
+Complete Process	 2:28:03
+
+Computation Speed	Simulation/Runtime
+Unsteady Flow Computations	58.4x
+Complete Process	58.4x
