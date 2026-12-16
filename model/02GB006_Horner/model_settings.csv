@@ -1,0 +1,33 @@
+category,setting,value
+General,Software,HEC-RAS 7.0.2
+General,Model type,Two-dimensional unsteady flow; rain-on-grid (precipitation applied to the 2D flow area)
+General,Coordinate system,NAD83 / UTM zone 17N (EPSG:26917)
+Domain and mesh,2D flow area,"Drainage basin of WSC gauge 02GB006 buffered by 100 m, perimeter smoothed"
+Domain and mesh,Area (km2),176.9
+Domain and mesh,Nominal cell size (m),30
+Domain and mesh,Number of cells,"190,543"
+Domain and mesh,Mean cell size (m),30.5
+Terrain,Source,Ontario lidar-derived DTM: OMAFRA Lidar Lake Erie 2016-18
+Terrain,Resolution,2 m (DTM averaged to 2 m)
+Terrain,Stream conditioning,Elevations made non-increasing along Ontario Hydro Network watercourses in the flow direction (lowered only where the flow path is blocked)
+Roughness,Manning's n,By Ontario Land Cover 2020 class (10 m); values in landcover_parameters_OLC.csv
+Roughness,Default Manning's n of the 2D area,0.06
+Infiltration,Method,SCS curve number
+Infiltration,Curve number,"By land-cover class and hydrologic soil group (GRCA soils layer), average antecedent conditions (AMC II); values in landcover_parameters_OLC.csv"
+Infiltration,Initial abstraction ratio,0.2
+Precipitation,Design storm,"IDF_CC 24 h alternating-block hyetograph, 15 min blocks, peak block ending at 12.25 h; spatially uniform"
+Precipitation,Storm depths (mm),"2-year 49.7; 25-year 99.2; 100-year 123.5; 100-year, SSP2-4.5 2041-2070 149.7"
+Boundary conditions,Outlet,"Normal depth, friction slope 0.005; boundary line centred at 536451 E, 4780120 N"
+Boundary conditions,Initial conditions,Dry
+Computation,Equation set,Diffusion wave
+Computation,Time step,"Adaptive (Courant 0.5-2), starting at 10 s"
+Computation,Implicit weighting factor (theta),1
+Computation,Water surface tolerance (m),0.003
+Computation,Volume tolerance (m),0.003
+Computation,Maximum iterations,20
+Computation,Matrix solver,PARDISO (Direct)
+Computation,Simulation window (h),48
+Output,Hydrograph output interval,15 min
+Output,Mapping output interval,1 h
+Runs,Main runs,49
+Runs,Robustness runs,8 (swamp n 0.08; swamp n 0.16; outlet slope 0.001; outlet slope 0.02; full-momentum equations (SWE-ELM))

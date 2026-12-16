@@ -1,0 +1,16 @@
+layer,change,scenarios,wetland_converted_ha,wetland_converted_pct_of_model_wetland,mean_mannings_n_model,mean_curve_number_model
+base,Current land cover (Ontario Land Cover 2020),"CN_only (n layer), SWE_base, base, n_only (CN layer), slope0.001_base, slope0.02_base, storage, unburned",0.0,0.0,0.0679,77.81
+rand25,25 % step of the random wetland removal order (seed 1): patches converted to cropland (OLC 53),"LC, combined",629.6,24.8,0.066,78.05
+rand50,50 % step of the random wetland removal order (seed 1): patches converted to cropland (OLC 53),"LC, combined",1239.6,48.9,0.064,78.25
+rand75,75 % step of the random wetland removal order (seed 1): patches converted to cropland (OLC 53),"LC, combined",1904.2,75.1,0.0622,78.39
+rand100,100 % step of the random wetland removal order (seed 1): patches converted to cropland (OLC 53),"CN_only (CN layer), LC, SWE_LC, combined, n_only (n layer), slope0.001_LC, slope0.02_LC",2536.3,100.0,0.0603,78.53
+rip,Wetland patches within 30 m of a watercourse converted to cropland,riparian,2197.6,86.6,0.0613,78.45
+norip,Wetland patches farther than 30 m from a watercourse converted to cropland,non_riparian,338.7,13.4,0.0668,77.9
+upper,Wetland patches in the half of the wetland area farther from the outlet converted to cropland,upper_half,1317.7,52.0,0.0637,78.22
+lower,Wetland patches in the half of the wetland area nearer the outlet converted to cropland,lower_half,1218.6,48.0,0.0645,78.12
+base_crop010,Current land cover; cropland n 0.10 (standard 0.06),base_n010,0.0,0.0,0.0934,77.81
+rand100_crop010,All wetland converted to cropland; cropland n 0.10,LC_n010,2536.3,100.0,0.0916,78.53
+base_crop015,Current land cover; cropland n 0.15 (standard 0.06),base_n015,0.0,0.0,0.1253,77.81
+rand100_crop015,All wetland converted to cropland; cropland n 0.15,LC_n015,2536.3,100.0,0.1306,78.53
+base_wetn008,Current land cover; treed and thicket swamp (OLC 31-35) n 0.08,wetn008_base,0.0,0.0,0.063,77.81
+base_wetn016,Current land cover; treed and thicket swamp (OLC 31-35) n 0.16,wetn016_base,0.0,0.0,0.073,77.81

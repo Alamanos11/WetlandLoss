@@ -1,0 +1,14 @@
+layer,change,scenarios,wetland_converted_ha,wetland_converted_pct_of_model_wetland,mean_mannings_n_model,mean_curve_number_model
+base,Current land cover (Ontario Land Cover 2020),"CN_only (n layer), base, n_only (CN layer), storage, window_test_144h, window_test_48h",0.0,0.0,0.0751,75.21
+rand25,25 % step of the random wetland removal order (seed 1): patches converted to cropland (OLC 53),LC,499.1,19.5,0.0735,75.38
+rand50,50 % step of the random wetland removal order (seed 1): patches converted to cropland (OLC 53),LC,1271.3,49.7,0.071,75.46
+rand75,75 % step of the random wetland removal order (seed 1): patches converted to cropland (OLC 53),LC,1896.8,74.1,0.0689,75.68
+rand100,100 % step of the random wetland removal order (seed 1): patches converted to cropland (OLC 53),"CN_only (CN layer), LC, n_only (n layer)",2558.7,100.0,0.0668,75.86
+rip,Wetland patches within 30 m of a watercourse converted to cropland,riparian,1970.2,77.0,0.0687,75.66
+norip,Wetland patches farther than 30 m from a watercourse converted to cropland,non_riparian,588.5,23.0,0.0732,75.42
+upper,Wetland patches in the half of the wetland area farther from the outlet converted to cropland,upper_half,1288.7,50.4,0.071,75.39
+lower,Wetland patches in the half of the wetland area nearer the outlet converted to cropland,lower_half,1270.0,49.6,0.0709,75.69
+base_crop010,Current land cover; cropland n 0.10 (standard 0.06),base_n010,0.0,0.0,0.0909,75.21
+rand100_crop010,All wetland converted to cropland; cropland n 0.10,LC_n010,2558.7,100.0,0.0882,75.86
+base_wetn008,Current land cover; treed and thicket swamp (OLC 31-35) n 0.08,wetn008_base,0.0,0.0,0.0696,75.21
+base_wetn016,Current land cover; treed and thicket swamp (OLC 31-35) n 0.16,wetn016_base,0.0,0.0,0.0809,75.21
