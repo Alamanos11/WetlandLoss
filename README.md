@@ -2,7 +2,7 @@
 
 Supplementary material: model settings, wetland-loss scenarios, results and figures of a two-dimensional rain-on-grid study (HEC-RAS 7.0.2) of how wetland loss changes 24 h design floods in five gauged basins of the Grand River watershed.
 
-Input datasets are public and are not redistributed. HEC-RAS model and result files are not included; the model settings are summarised in `model/` and the quantities used from the results are provided in `results/`.
+Input datasets are public and are not redistributed. HEC-RAS model and result files are not included because of size; the model settings are summarised in `model/` and the quantities used from the results are provided in `results/`.
 
 ## Sites
 
@@ -53,7 +53,7 @@ Wetland is Ontario Land Cover 2020 classes 31–38 inside the model domain, as 8
 
 Metrics in `results/sites/*/scen_results_<storm>.csv`: outlet peak (`peak_m3s`) and its timing (`t_peak_h`), outflow volume over the model area (`runoff_mm`), area with maximum depth above 0.1 and 0.3 m on the 2 m terrain (`flooded_km2_d01`, `flooded_km2_d03`) and, at Laurel Creek, the peak of the delayed upper-basin flood wave between 17.5 and 26 h (`wave2_m3s`). Columns `d_*_pct` give the change from the baseline of the same storm and parameters, in percent.
 
-## Input data (not included)
+## Input data (publicly available)
 
 - Ontario Digital Terrain Model (lidar-derived): OMAFRA Lidar Lake Erie 2016–18 and DEDSFM Upper Thames–Grand River 2025 (Land Information Ontario)
 - Ontario Land Cover, Version 1.0, 2020 baseline (Land Information Ontario)
